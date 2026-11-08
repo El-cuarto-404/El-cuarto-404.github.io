@@ -1,0 +1,12 @@
+[
+  { "numero": 0, "etiqueta": "Intro", "titulo": "Presentación del canal" },
+  { "numero": 1, "titulo": "Conecta Claude a tus programas con MCP" },
+  { "numero": 2, "titulo": "IA gratis en tu PC para crear contenido" },
+  { "numero": 3, "titulo": "Código con IA, pero seguro" },
+  { "numero": 4, "titulo": "Los prompts de las herramientas pro" },
+  { "numero": 5, "titulo": "Modelos de IA en tu propia tarjeta gráfica" },
+  { "numero": 6, "titulo": "Agentes de IA sin quemar tu presupuesto" },
+  { "numero": 7, "titulo": "Video y motion graphics con código" },
+  { "numero": 8, "titulo": "Respaldos para que tu servidor sobreviva" },
+  { "numero": 9, "titulo": "Deja Adobe sin perder tus atajos" }
+]

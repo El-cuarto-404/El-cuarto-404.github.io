@@ -1,0 +1,15 @@
+{
+  "nombre": "El cuarto 404",
+  "lineasTitulo": ["El cuarto", "404"],
+  "frase": "Las herramientas reales con las que programo, edito y animo este cuarto. Sin registros ni páginas trampa.",
+  "porQue": {
+    "titulo": "Por qué hago esto",
+    "borrador": true,
+    "parrafos": [
+      "Programo, edito y animo este cuarto de madrugada. Sobrevivo como freelance a las 3 AM.",
+      "Todo lo que aparece en mis videos está aquí: herramientas reales, sin registros ni páginas trampa.",
+      "Sígueme si tú también trabajas mejor de madrugada, o guarda esta página para robarme las herramientas."
+    ]
+  },
+  "repositorio": "https://github.com/El-cuarto-404/El-cuarto-404.github.io"
+}

@@ -1,0 +1,51 @@
+// Íconos de simple-icons que usa la página. Se importan uno por uno para que
+// el bundle no cargue los miles de logos del paquete.
+// Para usar un ícono nuevo en redes.json o en el campo "icono" de recursos.json:
+// búscalo en https://simpleicons.org, impórtalo aquí y agrégalo al mapa con su slug.
+import {
+  siAstro,
+  siAudacity,
+  siBlender,
+  siClaude,
+  siDavinciresolve,
+  siDocker,
+  siFacebook,
+  siGimp,
+  siGithub,
+  siHuggingface,
+  siInkscape,
+  siInstagram,
+  siKrita,
+  siModelcontextprotocol,
+  siN8n,
+  siOllama,
+  siPostgresql,
+  siReact,
+  siThreedotjs,
+  siTiktok,
+  siYoutube,
+} from 'simple-icons'
+
+export const iconos = {
+  astro: siAstro,
+  audacity: siAudacity,
+  blender: siBlender,
+  claude: siClaude,
+  davinciresolve: siDavinciresolve,
+  docker: siDocker,
+  facebook: siFacebook,
+  gimp: siGimp,
+  github: siGithub,
+  huggingface: siHuggingface,
+  inkscape: siInkscape,
+  instagram: siInstagram,
+  krita: siKrita,
+  modelcontextprotocol: siModelcontextprotocol,
+  n8n: siN8n,
+  ollama: siOllama,
+  postgresql: siPostgresql,
+  react: siReact,
+  threedotjs: siThreedotjs,
+  tiktok: siTiktok,
+  youtube: siYoutube,
+}

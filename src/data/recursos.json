@@ -1,0 +1,394 @@
+[
+  {
+    "id": "mcp-servers",
+    "titulo": "MCP Servers oficiales",
+    "corto": "MCP",
+    "url": "https://github.com/modelcontextprotocol/servers",
+    "descripcion": "Conectores oficiales para que Claude lea archivos y use Git, bases de datos y el navegador.",
+    "categoria": "claude-mcp",
+    "episodios": [0, 1],
+    "destacado": true,
+    "icono": "modelcontextprotocol",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "awesome-mcp-servers",
+    "titulo": "Awesome MCP Servers",
+    "url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "descripcion": "Directorio de la comunidad con cientos de servidores MCP gratuitos, por categoría.",
+    "categoria": "claude-mcp",
+    "episodios": [1],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "blender-mcp",
+    "titulo": "Blender MCP",
+    "url": "https://github.com/ahujasid/blender-mcp",
+    "descripcion": "Conecta Claude con Blender para modelar, mover cámaras y crear materiales.",
+    "categoria": "claude-mcp",
+    "episodios": [1, 7],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "davinci-resolve-mcp",
+    "titulo": "DaVinci Resolve MCP",
+    "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+    "descripcion": "Controla líneas de tiempo, cortes y proyectos de DaVinci Resolve desde Claude.",
+    "categoria": "claude-mcp",
+    "episodios": [1],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "awesome-claude-code",
+    "titulo": "Awesome Claude Code",
+    "url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "descripcion": "Skills, hooks y configuraciones de Claude Code listas para copiar a tus proyectos.",
+    "categoria": "claude-mcp",
+    "episodios": [1],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "system-prompts-ai-tools",
+    "titulo": "System prompts de herramientas de IA",
+    "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+    "descripcion": "Los system prompts internos de Cursor, Windsurf, v0, Devin y Claude Code.",
+    "categoria": "prompts",
+    "episodios": [4],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "anthropic-prompt-tutorial",
+    "titulo": "Tutorial de prompts de Anthropic",
+    "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+    "descripcion": "Curso interactivo y gratuito para estructurar prompts con etiquetas XML.",
+    "categoria": "prompts",
+    "episodios": [4],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "awesome-chatgpt-prompts",
+    "titulo": "Awesome ChatGPT Prompts",
+    "url": "https://github.com/f/awesome-chatgpt-prompts",
+    "descripcion": "Biblioteca abierta de instrucciones organizadas por rol técnico.",
+    "categoria": "prompts",
+    "episodios": [4],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "awesome-cursorrules",
+    "titulo": "Awesome Cursor Rules",
+    "url": "https://github.com/PatrickJS/awesome-cursorrules",
+    "descripcion": "Reglas para Cursor, Claude y Windsurf que obligan a la IA a escribir código limpio y seguro.",
+    "categoria": "prompts",
+    "episodios": [3],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "ollama",
+    "titulo": "Ollama",
+    "url": "https://github.com/ollama/ollama",
+    "descripcion": "Descarga y corre modelos de texto y código en tu PC con un solo comando.",
+    "categoria": "ia-local",
+    "episodios": [5],
+    "comando": "curl -fsSL https://ollama.com/install.sh | sh",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "llama-cpp",
+    "titulo": "llama.cpp",
+    "url": "https://github.com/ggerganov/llama.cpp",
+    "descripcion": "Motor en C/C++ para correr modelos GGUF exprimiendo cualquier tarjeta gráfica.",
+    "categoria": "ia-local",
+    "episodios": [5],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "vram-calculator",
+    "titulo": "Calculadora de VRAM",
+    "url": "https://huggingface.co/spaces/NyxKrage/LLM-Model-VRAM-Calculator",
+    "descripcion": "Calcula qué cuantización (Q4, Q6, Q8) cabe en tu tarjeta gráfica antes de descargar.",
+    "categoria": "ia-local",
+    "episodios": [5],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "f5-tts",
+    "titulo": "F5-TTS",
+    "url": "https://github.com/SWivid/F5-TTS",
+    "descripcion": "Clona voces y genera narración a partir de texto, gratis en tu PC.",
+    "categoria": "ia-creadores",
+    "episodios": [2],
+    "comando": "pip install f5-tts",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "orpheus-tts",
+    "titulo": "Orpheus TTS",
+    "url": "https://github.com/canopylabs/orpheus-tts",
+    "descripcion": "Genera voz con emociones a partir de texto, corriendo en tu PC.",
+    "categoria": "ia-creadores",
+    "episodios": [2],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "whisper-standalone-win",
+    "titulo": "Whisper Standalone",
+    "url": "https://github.com/Purfview/whisper-standalone-win",
+    "descripcion": "Subtítulos .srt automáticos en segundos y sin marca de agua.",
+    "categoria": "ia-creadores",
+    "episodios": [2],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "rembg",
+    "titulo": "rembg",
+    "url": "https://github.com/danielgatis/rembg",
+    "descripcion": "Quita el fondo de imágenes por lotes desde la terminal o con Python.",
+    "categoria": "ia-creadores",
+    "episodios": [2],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "birefnet",
+    "titulo": "BiRefNet",
+    "url": "https://github.com/ZhengPeng7/BiRefNet",
+    "descripcion": "Modelo de recorte de alta precisión para fondos de imágenes y video.",
+    "categoria": "ia-creadores",
+    "episodios": [2],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "upscayl",
+    "titulo": "Upscayl",
+    "url": "https://github.com/upscayl/upscayl",
+    "descripcion": "Escala imágenes y texturas con IA. App de escritorio gratuita.",
+    "categoria": "ia-creadores",
+    "episodios": [2],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "blender",
+    "titulo": "Blender",
+    "url": "https://www.blender.org",
+    "descripcion": "Modelado, animación 3D y VFX. Aquí está construido todo el cuarto 404.",
+    "categoria": "video-3d",
+    "episodios": [0, 7, 9],
+    "destacado": true,
+    "icono": "blender",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "remotion",
+    "titulo": "Remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "descripcion": "Programa videos y motion graphics con React y CSS, con control de cada frame.",
+    "categoria": "video-3d",
+    "episodios": [0, 7],
+    "destacado": true,
+    "icono": "github",
+    "comando": "npx create-video@latest",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "motion-canvas",
+    "titulo": "Motion Canvas",
+    "url": "https://github.com/motion-canvas/motion-canvas",
+    "descripcion": "Librería en TypeScript para animaciones técnicas sincronizadas con el audio.",
+    "categoria": "video-3d",
+    "episodios": [7],
+    "comando": "npm init @motion-canvas@latest",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "davinci-resolve",
+    "titulo": "DaVinci Resolve",
+    "corto": "DaVinci",
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "descripcion": "Edición de video y composición con Fusion. No es open source; la versión gratis no deja marca.",
+    "categoria": "video-3d",
+    "episodios": [0, 9],
+    "destacado": true,
+    "icono": "davinciresolve",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "gimp",
+    "titulo": "GIMP",
+    "url": "https://www.gimp.org",
+    "descripcion": "Editor de imágenes libre. Úsalo con PhotoGIMP si vienes de Photoshop.",
+    "categoria": "diseno-audio",
+    "episodios": [9],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "photogimp",
+    "titulo": "PhotoGIMP",
+    "url": "https://github.com/Diolinux/PhotoGIMP",
+    "descripcion": "Parche que deja la interfaz y los atajos de GIMP iguales a los de Photoshop.",
+    "categoria": "diseno-audio",
+    "episodios": [9],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "krita",
+    "titulo": "Krita",
+    "url": "https://krita.org",
+    "descripcion": "Pintura digital libre con una interfaz moderna desde el primer día.",
+    "categoria": "diseno-audio",
+    "episodios": [9],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "krita-ai-diffusion",
+    "titulo": "Krita AI Diffusion",
+    "url": "https://github.com/Acly/krita-ai-diffusion",
+    "descripcion": "Genera imágenes con IA local dentro de Krita, sin cobros.",
+    "categoria": "diseno-audio",
+    "episodios": [9],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "inkscape",
+    "titulo": "Inkscape",
+    "url": "https://inkscape.org",
+    "descripcion": "Vectores y logos. En el asistente inicial elige el perfil de Illustrator para conservar atajos.",
+    "categoria": "diseno-audio",
+    "episodios": [9],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "audacity",
+    "titulo": "Audacity",
+    "url": "https://www.audacityteam.org",
+    "descripcion": "Editor de audio libre para grabar y limpiar tu voz.",
+    "categoria": "diseno-audio",
+    "episodios": [9],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "openvino-audacity",
+    "titulo": "OpenVINO para Audacity",
+    "url": "https://github.com/intel/openvino-plugins-ai-audacity",
+    "descripcion": "Reducción de ruido y separación de voz con IA local dentro de Audacity.",
+    "categoria": "diseno-audio",
+    "episodios": [9],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "astro",
+    "titulo": "Astro",
+    "url": "https://astro.build",
+    "descripcion": "Framework para webs rápidas. La base de mi stack.",
+    "categoria": "desarrollo-web",
+    "episodios": [0],
+    "destacado": true,
+    "icono": "astro",
+    "comando": "npm create astro@latest",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "react",
+    "titulo": "React",
+    "url": "https://react.dev",
+    "descripcion": "Librería para interfaces interactivas. La uso junto con Astro y Three.js.",
+    "categoria": "desarrollo-web",
+    "episodios": [0],
+    "destacado": true,
+    "icono": "react",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "threejs",
+    "titulo": "Three.js",
+    "url": "https://threejs.org",
+    "descripcion": "3D en el navegador con WebGL.",
+    "categoria": "desarrollo-web",
+    "episodios": [0],
+    "destacado": true,
+    "icono": "threedotjs",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "gitleaks",
+    "titulo": "Gitleaks",
+    "url": "https://github.com/zricethezav/gitleaks",
+    "descripcion": "Detecta llaves de API, tokens y contraseñas en tu código antes de subirlo a GitHub.",
+    "categoria": "desarrollo-web",
+    "episodios": [3],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "owasp-cheatsheets",
+    "titulo": "OWASP Cheat Sheets",
+    "url": "https://github.com/OWASP/CheatSheetSeries",
+    "descripcion": "Guía oficial para asegurar autenticación, APIs REST y bases de datos.",
+    "categoria": "desarrollo-web",
+    "episodios": [3],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "clean-code-javascript",
+    "titulo": "Clean Code JavaScript",
+    "url": "https://github.com/ryanmcdermott/clean-code-javascript",
+    "descripcion": "Principios de código limpio para estructurar proyectos y revisar lo que genera la IA.",
+    "categoria": "desarrollo-web",
+    "episodios": [3],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "litellm",
+    "titulo": "LiteLLM",
+    "url": "https://github.com/BerriAI/litellm",
+    "descripcion": "Proxy para tus llaves de API con límites de presupuesto y de llamadas por minuto.",
+    "categoria": "servidores",
+    "episodios": [6],
+    "comando": "pip install 'litellm[proxy]'",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "langfuse",
+    "titulo": "Langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "descripcion": "Monitorea a tus agentes: detecta bucles y mide cuánto cuesta cada paso.",
+    "categoria": "servidores",
+    "episodios": [6],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "n8n",
+    "titulo": "n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "descripcion": "Automatización por nodos que alojas tú mismo, con tus propias reglas de parada.",
+    "categoria": "servidores",
+    "episodios": [6],
+    "comando": "npx n8n",
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "restic",
+    "titulo": "restic",
+    "url": "https://github.com/restic/restic",
+    "descripcion": "Respaldos automáticos, rápidos y cifrados fuera de tu servidor.",
+    "categoria": "servidores",
+    "episodios": [8],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "docker-volume-backup",
+    "titulo": "docker-volume-backup",
+    "url": "https://github.com/offen/docker-volume-backup",
+    "descripcion": "Respalda volúmenes de Docker, bases de datos incluidas, a almacenamiento externo o local.",
+    "categoria": "servidores",
+    "episodios": [8],
+    "agregado": "2026-11-07"
+  },
+  {
+    "id": "pghero",
+    "titulo": "PgHero",
+    "url": "https://github.com/ankane/pghero",
+    "descripcion": "Panel ligero para vigilar el estado y las consultas lentas de PostgreSQL.",
+    "categoria": "servidores",
+    "episodios": [8],
+    "agregado": "2026-11-07"
+  }
+]

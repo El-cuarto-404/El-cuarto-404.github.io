@@ -1,0 +1,55 @@
+/* Paleta tomada de la escena del avatar (skill avatar-cuarto-lowpoly).
+   Contrastes medidos sobre --noche salvo que se indique otra cosa. */
+:root {
+  color-scheme: dark;
+
+  --noche: #141826; /* niebla del cuarto: fondo */
+  --muro: #1d2027; /* pantalón / sombras: superficies */
+  --muro-alto: #262a33; /* hover sobre --muro */
+  --hoodie: #33353c; /* sudadera: bordes y divisores */
+  --hueso: #e9e4da; /* tenis: texto principal (14:1) */
+  --hueso-suave: #aca89f; /* descripciones (7.4:1) */
+  --hueso-tenue: #8f8b84; /* datos secundarios (5.2:1, 4.8:1 sobre --muro) */
+
+  /* El azul significa "esto se puede tocar". No se usa como decoración. */
+  --audifonos: #3a7bd5; /* foco, indicadores, íconos (4.2:1: no para texto chico) */
+  --audifonos-hondo: #2b62b3; /* relleno de botones con texto --hueso (4.7:1) */
+  --audifonos-claro: #7aa6e8; /* enlaces de texto (7.1:1) */
+
+  /* El rojo aparece una sola vez: "Por qué hago esto". Texto ≥ 24 px encima (4:1). */
+  --silla: #c2413a;
+  --silla-oscura: #a8362f;
+  --silla-honda: #b43b34;
+  --silla-clara: #cc4c44;
+
+  --fuente-display: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif;
+  --fuente-texto: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fuente-codigo: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', 'JetBrains Mono', Menlo, Consolas,
+    monospace;
+
+  /* Cuarta justa (1.333) sobre 17 px */
+  --t-13: 0.8125rem;
+  --t-17: 1.0625rem;
+  --t-23: 1.419rem;
+  --t-30: 1.8875rem;
+  --t-40: 2.519rem;
+  --t-54: 3.356rem;
+  --t-hero: clamp(2.6rem, 8vw, 4.5rem);
+
+  --esp-1: 0.25rem;
+  --esp-2: 0.5rem;
+  --esp-3: 0.75rem;
+  --esp-4: 1rem;
+  --esp-5: 1.5rem;
+  --esp-6: 2rem;
+  --esp-7: 3rem;
+  --esp-8: 4rem;
+  --esp-9: 6rem;
+
+  --margen: clamp(1rem, 4.5vw, 3rem);
+  --ancho: 78rem;
+  --medida: 64ch;
+
+  /* Chaflán: una esquina recortada, solo en elementos interactivos */
+  --corte: 10px;
+}

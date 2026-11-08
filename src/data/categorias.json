@@ -1,0 +1,42 @@
+[
+  {
+    "id": "claude-mcp",
+    "nombre": "Claude y MCP",
+    "descripcion": "Conectores para que Claude use tus programas, y recursos para Claude Code."
+  },
+  {
+    "id": "prompts",
+    "nombre": "Prompts y reglas",
+    "descripcion": "Cómo escriben sus instrucciones las herramientas de IA, y cómo escribir las tuyas."
+  },
+  {
+    "id": "ia-local",
+    "nombre": "Modelos en tu PC",
+    "descripcion": "Corre modelos de lenguaje en tu tarjeta gráfica sin pagar una API."
+  },
+  {
+    "id": "ia-creadores",
+    "nombre": "IA para voz e imagen",
+    "descripcion": "Voz, subtítulos, recortes y escalado que corren en tu computadora."
+  },
+  {
+    "id": "video-3d",
+    "nombre": "Video, 3D y motion",
+    "descripcion": "Con esto se construye y se anima este cuarto."
+  },
+  {
+    "id": "diseno-audio",
+    "nombre": "Diseño y audio sin Adobe",
+    "descripcion": "Alternativas libres que conservan tus atajos de teclado."
+  },
+  {
+    "id": "desarrollo-web",
+    "nombre": "Desarrollo web",
+    "descripcion": "Mi stack para webs interactivas y lo que uso para que el código salga seguro."
+  },
+  {
+    "id": "servidores",
+    "nombre": "Agentes y servidores",
+    "descripcion": "Control de gastos, automatización y respaldos para lo que corre todo el día."
+  }
+]
