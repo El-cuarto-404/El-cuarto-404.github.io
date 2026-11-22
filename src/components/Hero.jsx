@@ -81,21 +81,23 @@ export default function Hero({ episodio, onVerEpisodio }) {
               data-parallax-speed={(0.1 + (i % 3) * 0.05).toFixed(2)}
               style={{ '--x': RANURAS[i].x, '--y': RANURAS[i].y }}
             >
-              <a
-                className="kit__chip chaflan"
-                href={r.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-kit-chip
-                onPointerEnter={() => setActivo(i)}
-                onPointerLeave={() => setActivo(null)}
-                onFocus={() => setActivo(i)}
-                onBlur={() => setActivo(null)}
-              >
-                <Icono icono={iconos[r.icono]} />
-                <span>{r.corto ?? r.titulo}</span>
-                <span className="sr-only"> (abre en otra pestaña)</span>
-              </a>
+              <span className="kit__ancla">
+                <a
+                  className="kit__chip chaflan"
+                  href={r.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-kit-chip
+                  onPointerEnter={() => setActivo(i)}
+                  onPointerLeave={() => setActivo(null)}
+                  onFocus={() => setActivo(i)}
+                  onBlur={() => setActivo(null)}
+                >
+                  <Icono icono={iconos[r.icono]} />
+                  <span>{r.corto ?? r.titulo}</span>
+                  <span className="sr-only"> (abre en otra pestaña)</span>
+                </a>
+              </span>
             </li>
           ))}
         </ul>

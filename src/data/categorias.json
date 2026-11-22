@@ -38,5 +38,15 @@
     "id": "servidores",
     "nombre": "Agentes y servidores",
     "descripcion": "Control de gastos, automatización y respaldos para lo que corre todo el día."
+  },
+  {
+    "id": "organizacion",
+    "nombre": "Organización",
+    "descripcion": "Tableros y tareas de código abierto para terminar lo que empiezas."
+  },
+  {
+    "id": "hardware",
+    "nombre": "Hardware y macros",
+    "descripcion": "Firmware y proyectos abiertos para armar tu propio controlador de atajos."
   }
 ]

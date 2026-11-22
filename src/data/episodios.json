@@ -8,5 +8,11 @@
   { "numero": 6, "titulo": "Agentes de IA sin quemar tu presupuesto" },
   { "numero": 7, "titulo": "Video y motion graphics con código" },
   { "numero": 8, "titulo": "Respaldos para que tu servidor sobreviva" },
-  { "numero": 9, "titulo": "Deja Adobe sin perder tus atajos" }
+  { "numero": 9, "titulo": "Deja Adobe sin perder tus atajos" },
+  { "numero": 10, "titulo": "Cotiza como freelance sin regalar tu trabajo" },
+  { "numero": 11, "titulo": "No rompas producción de madrugada" },
+  { "numero": 12, "titulo": "Animaciones con código, directo a MP4" },
+  { "numero": 13, "titulo": "Que un apagón no borre tu trabajo" },
+  { "numero": 14, "titulo": "Termina un proyecto antes de empezar otro" },
+  { "numero": 15, "titulo": "Tu propio teclado de macros por $10" }
 ]

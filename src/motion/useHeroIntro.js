@@ -120,6 +120,7 @@ export function useHeroIntro(scope, { reduce, fino }) {
       // Profundidad leve con el puntero, solo en puntero fino.
       if (fino && el.chips.length) {
         const capas = el.chips.map((chip, i) => ({
+          ancla: chip.parentElement,
           prof: 0.022 + (i % 3) * 0.012,
           x: gsap.quickTo(chip, 'x', { duration: 0.9, ease: ease.suave }),
           y: gsap.quickTo(chip, 'y', { duration: 0.9, ease: ease.suave }),
@@ -128,8 +129,11 @@ export function useHeroIntro(scope, { reduce, fino }) {
           const r = root.getBoundingClientRect()
           const dx = e.clientX - r.left - r.width / 2
           const dy = e.clientY - r.top - r.height / 2
+          const ancho = document.documentElement.clientWidth
           capas.forEach((c) => {
-            c.x(dx * c.prof)
+            // El ancla no se mueve con el puntero: marca cuánto puede correrse el chip sin cortarse.
+            const a = c.ancla.getBoundingClientRect()
+            c.x(gsap.utils.clamp(Math.min(0, 2 - a.left), Math.max(0, ancho - 2 - a.right), dx * c.prof))
             c.y(dy * c.prof)
           })
         })

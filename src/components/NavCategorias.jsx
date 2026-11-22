@@ -79,7 +79,7 @@ export default function NavCategorias({ secciones, children }) {
 
   return (
     <aside className="lateral" data-barra-categorias>
-      <nav className="nav" aria-label="Categorías">
+      <nav className="nav" aria-label="Categorías" hidden={!secciones.length}>
         <div className="nav__pista" ref={pistaRef}>
           <div className="nav__marco" ref={marcoRef}>
             <ul className="nav__lista" role="list">

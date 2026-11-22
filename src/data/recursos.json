@@ -124,7 +124,7 @@
   {
     "id": "orpheus-tts",
     "titulo": "Orpheus TTS",
-    "url": "https://github.com/canopylabs/orpheus-tts",
+    "url": "https://github.com/canopyai/Orpheus-TTS",
     "descripcion": "Genera voz con emociones a partir de texto, corriendo en tu PC.",
     "categoria": "ia-creadores",
     "episodios": [2],
@@ -183,7 +183,7 @@
     "url": "https://github.com/remotion-dev/remotion",
     "descripcion": "Programa videos y motion graphics con React y CSS, con control de cada frame.",
     "categoria": "video-3d",
-    "episodios": [0, 7],
+    "episodios": [0, 7, 12],
     "destacado": true,
     "icono": "github",
     "comando": "npx create-video@latest",
@@ -280,7 +280,7 @@
     "url": "https://astro.build",
     "descripcion": "Framework para webs rápidas. La base de mi stack.",
     "categoria": "desarrollo-web",
-    "episodios": [0],
+    "episodios": [0, 10],
     "destacado": true,
     "icono": "astro",
     "comando": "npm create astro@latest",
@@ -390,5 +390,140 @@
     "categoria": "servidores",
     "episodios": [8],
     "agregado": "2026-11-07"
+  },
+  {
+    "id": "open-saas",
+    "titulo": "Open SaaS",
+    "url": "https://github.com/wasp-lang/open-saas",
+    "descripcion": "Plantilla SaaS libre con autenticación, pagos con Stripe, panel de admin y base de datos.",
+    "categoria": "desarrollo-web",
+    "episodios": [10],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "nextjs-boilerplate",
+    "titulo": "Next.js Boilerplate",
+    "url": "https://github.com/ixartz/Next-js-Boilerplate",
+    "descripcion": "Base de Next.js lista para producción, con autenticación, base de datos y pruebas.",
+    "categoria": "desarrollo-web",
+    "episodios": [10],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "husky",
+    "titulo": "Husky",
+    "url": "https://github.com/typicode/husky",
+    "descripcion": "Corre revisiones en cada commit o push y lo detiene si encuentra un error.",
+    "categoria": "desarrollo-web",
+    "episodios": [11],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "biome",
+    "titulo": "Biome",
+    "url": "https://github.com/biomejs/biome",
+    "descripcion": "Formateador y linter ultrarrápido hecho en Rust. Alternativa a ESLint y Prettier.",
+    "categoria": "desarrollo-web",
+    "episodios": [11],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "coolify",
+    "titulo": "Coolify",
+    "url": "https://github.com/coollabsio/coolify",
+    "descripcion": "Alternativa libre a Vercel y Netlify en tu servidor, con vistas previas y rollback en un clic.",
+    "categoria": "servidores",
+    "episodios": [11],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "gsap",
+    "titulo": "GSAP",
+    "url": "https://github.com/greensock/GSAP",
+    "descripcion": "El estándar para crear animaciones web y motion graphics fluidos con código.",
+    "categoria": "video-3d",
+    "episodios": [12],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "syncthing",
+    "titulo": "Syncthing",
+    "url": "https://github.com/syncthing/syncthing",
+    "descripcion": "Sincroniza tus carpetas de trabajo entre dispositivos en tiempo real, sin nubes de pago.",
+    "categoria": "servidores",
+    "episodios": [13],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "gitwatch",
+    "titulo": "gitwatch",
+    "url": "https://github.com/gitwatch/gitwatch",
+    "descripcion": "Vigila tu proyecto y crea un commit de Git en cada cambio. Para Linux y macOS.",
+    "categoria": "servidores",
+    "episodios": [13],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "kmk-firmware",
+    "titulo": "KMK Firmware",
+    "url": "https://github.com/KMKfw/kmk_firmware",
+    "descripcion": "Convierte una Pi Pico en teclado de macros editando un archivo .py. Ya no tiene mantenimiento activo.",
+    "categoria": "hardware",
+    "episodios": [15],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "qmk-firmware",
+    "titulo": "QMK Firmware",
+    "url": "https://github.com/qmk/qmk_firmware",
+    "descripcion": "El estándar de código abierto para programar teclados personalizados y capas de atajos.",
+    "categoria": "hardware",
+    "episodios": [15],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "via",
+    "titulo": "VIA",
+    "url": "https://usevia.app",
+    "descripcion": "Cambia atajos y capas de teclados compatibles con QMK desde el navegador, en tiempo real.",
+    "categoria": "hardware",
+    "episodios": [15],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "duckypad",
+    "titulo": "duckyPad",
+    "url": "https://github.com/dekuNukem/duckyPad",
+    "descripcion": "Macropad de código abierto de referencia, con perfiles por aplicación.",
+    "categoria": "hardware",
+    "episodios": [15],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "kanri",
+    "titulo": "Kanri",
+    "url": "https://github.com/kanriapp/kanri",
+    "descripcion": "Tablero Kanban minimalista que funciona sin internet ni cuenta y guarda todo en tu PC.",
+    "categoria": "organizacion",
+    "episodios": [14],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "super-productivity",
+    "titulo": "Super Productivity",
+    "url": "https://github.com/super-productivity/super-productivity",
+    "descripcion": "Tareas, tableros y control de tiempo en una app libre, sin cuenta ni suscripción.",
+    "categoria": "organizacion",
+    "episodios": [14],
+    "agregado": "2026-11-21"
+  },
+  {
+    "id": "vikunja",
+    "titulo": "Vikunja",
+    "url": "https://github.com/go-vikunja/vikunja",
+    "descripcion": "Kanban que alojas tú mismo. Puedes limitar una columna a una sola tarea a la vez.",
+    "categoria": "organizacion",
+    "episodios": [14],
+    "agregado": "2026-11-21"
   }
 ]
