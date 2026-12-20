@@ -35,8 +35,9 @@ export function validar() {
   const error = (msg) => errores.push(msg)
   const aviso = (msg) => avisos.push(msg)
 
-  let categorias, recursos, episodios, redes, sitio
+  let segunda, categorias, recursos, episodios, redes, sitio
   try {
+    segunda = leerJSON('temporada2.json')
     categorias = leerJSON('categorias.json')
     recursos = leerJSON('recursos.json')
     episodios = leerJSON('episodios.json')
@@ -125,6 +126,33 @@ export function validar() {
   const totalDestacados = recursos.filter((r) => r.destacado).length
   if (totalDestacados > 9) aviso(`Hay ${totalDestacados} destacados; en el hero caben bien hasta 9`)
 
+  // Temporada 2 comparte las URL de T1 mediante referencia.
+  const numerosT2 = new Set()
+  const vistos = new Set()
+  segunda.episodios.forEach(({ numero, titulo }, i) => {
+    if (numero !== i + 1 || !titulo?.trim()) error(`T2: revisa el episodio ${i + 1}`)
+    numerosT2.add(numero)
+  })
+  const usados = new Set()
+  segunda.secciones.forEach(({ id, nombre, descripcion, recursos: filas }) => {
+    if (!esKebab(id) || idsCategoria.has(id) || !nombre || !descripcion) error(`T2: sección inválida ${id}`)
+    idsCategoria.add(id)
+    filas.forEach((r) => {
+      const url = r.url ?? recursos.find((x) => x.id === r.referencia)?.url
+      if (!esHttps(url) || vistos.has(url)) error(`T2: enlace inválido o duplicado en ${r.titulo}`)
+      vistos.add(url)
+      if (!r.titulo?.trim() || !r.descripcion?.trim() || r.descripcion.length > MAX_DESCRIPCION) {
+        error(`T2: revisa título y descripción de ${url}`)
+      }
+      if (!r.episodios?.length) error(`T2: falta episodio en ${url}`)
+      r.episodios?.forEach((n) => {
+        if (!numerosT2.has(n)) error(`T2: episodio inexistente ${n} en ${url}`)
+        usados.add(n)
+      })
+    })
+  })
+  for (const n of numerosT2) if (!usados.has(n)) error(`T2: episodio ${n} sin enlaces`)
+
   // redes.json
   redes.forEach((red, i) => {
     const donde = `redes.json[${i}]`
@@ -140,7 +168,7 @@ export function validar() {
   if (!sitio.frase) error('sitio.json: falta "frase"')
   if (sitio.porQue?.borrador) aviso('sitio.json: "Por qué hago esto" sigue marcado como borrador')
 
-  return { errores, avisos, totales: { recursos: recursos.length, categorias: categorias.length, episodios: episodios.length } }
+  return { errores, avisos, totales: { recursos: new Set([...recursos.map((r) => r.url), ...vistos]).size, categorias: idsCategoria.size, episodios: episodios.length + numerosT2.size } }
 }
 
 // Se ejecuta solo cuando se llama directamente (npm run validar), no al importarlo.

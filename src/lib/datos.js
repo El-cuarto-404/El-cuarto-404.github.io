@@ -1,3 +1,4 @@
+import segunda from '../data/temporada2.json'
 import categorias from '../data/categorias.json'
 import recursos from '../data/recursos.json'
 import episodios from '../data/episodios.json'
@@ -8,24 +9,37 @@ const masReciente = (r) => Math.max(...r.episodios)
 const porRecencia = (a, b) =>
   b.agregado.localeCompare(a.agregado) || masReciente(b) - masReciente(a)
 
-export const secciones = categorias.map((cat) => ({
+const secciones = categorias.map((cat) => ({
   ...cat,
   recursos: recursos.filter((r) => r.categoria === cat.id).sort(porRecencia),
 }))
 
 export const destacados = recursos.filter((r) => r.destacado)
 
-export const episodiosOrdenados = [...episodios].sort((a, b) => b.numero - a.numero)
-export const ultimoEpisodio = episodiosOrdenados[0]
+const enlaces = new Map(recursos.map((r) => [r.id, r.url]))
+const seccionesT2 = segunda.secciones.map((s) => ({
+  ...s,
+  recursos: s.recursos.map((r) => ({
+    ...r,
+    url: r.url ?? enlaces.get(r.referencia),
+  })),
+}))
 
-export const buscarEpisodio = (numero) => episodios.find((e) => e.numero === numero)
+export const temporadas = {
+  1: { episodios, secciones },
+  2: { episodios: segunda.episodios, secciones: seccionesT2 },
+}
+
+export const buscarEpisodio = (numero, temp = 1) =>
+  temporadas[temp].episodios.find((e) => e.numero === numero)
 
 export const etiquetaEpisodio = (ep) => ep.etiqueta ?? `Ep. ${ep.numero}`
 
 export const nombreEpisodio = (ep) =>
   ep.numero === 0 ? ep.titulo : `Episodio ${ep.numero}: ${ep.titulo}`
 
-export function filtrarSecciones(numero) {
+export function filtrarSecciones(numero, temp) {
+  const { secciones } = temporadas[temp]
   if (numero == null) return secciones
   return secciones
     .map((s) => ({ ...s, recursos: s.recursos.filter((r) => r.episodios.includes(numero)) }))

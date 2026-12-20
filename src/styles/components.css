@@ -716,3 +716,46 @@ a.red:hover {
   color: var(--audifonos-claro);
   text-underline-offset: 0.22em;
 }
+
+.temporadas {
+  display: flex;
+  margin-top: var(--esp-3);
+  border-bottom: 1px solid var(--hoodie);
+}
+
+.temporadas button {
+  min-height: 46px;
+  padding: 0 clamp(6px, 2vw, 24px);
+  font-weight: 700;
+  color: var(--hueso-suave);
+  border-bottom: 3px solid transparent;
+}
+
+.temporadas button[aria-pressed='true'] {
+  color: var(--audifonos-claro);
+  border-color: currentColor;
+}
+
+.temporadas button:hover,
+.lecturas summary:hover {
+  color: var(--hueso);
+}
+
+.lecturas summary {
+  cursor: pointer;
+  color: var(--audifonos-claro);
+  padding-block: var(--esp-3);
+  font-weight: 700;
+}
+
+.lecturas .seccion__lista {
+  margin-top: 0;
+  border-left: 2px solid var(--hoodie);
+  padding-left: var(--esp-4);
+}
+
+.filtro__guia {
+  max-width: var(--medida);
+  margin-top: var(--esp-2);
+  color: var(--hueso-suave);
+}

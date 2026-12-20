@@ -1,0 +1,864 @@
+{
+  "episodios": [
+    {
+      "numero": 1,
+      "titulo": "No pagues $20 de IA (todavía)"
+    },
+    {
+      "numero": 2,
+      "titulo": "Tu página web gratis con GitHub Pages"
+    },
+    {
+      "numero": 3,
+      "titulo": "Cinco skills de Claude Code para creadores"
+    },
+    {
+      "numero": 4,
+      "titulo": "Mods de Claude Code para tu terminal"
+    },
+    {
+      "numero": 5,
+      "titulo": "De videos largos a clips verticales con OpenShorts"
+    },
+    {
+      "numero": 6,
+      "titulo": "Supabase o Firebase para guardar tus datos"
+    },
+    {
+      "numero": 7,
+      "titulo": "Dónde publicar la web de un cliente"
+    },
+    {
+      "numero": 8,
+      "titulo": "Qué modelos de IA caben en tu PC"
+    },
+    {
+      "numero": 9,
+      "titulo": "ElevenLabs y alternativas para narrar con tu voz"
+    },
+    {
+      "numero": 10,
+      "titulo": "La fábrica de contenido en tu terminal",
+      "guia": "Empieza con Claude YouTube para el guion. Activa Recording Mode y Blast Radius antes de grabar, recorta con OpenShorts y adapta el texto para cada red con Marketing Skills."
+    }
+  ],
+  "secciones": [
+    {
+      "id": "ia-video",
+      "nombre": "Código y video con IA",
+      "descripcion": "Compara el costo de programar y generar clips antes de pagar una suscripción.",
+      "recursos": [
+        {
+          "titulo": "OpenCode",
+          "url": "https://opencode.ai/docs",
+          "descripcion": "Instala el asistente de programación y configura tu primer proyecto.",
+          "episodios": [
+            1
+          ]
+        },
+        {
+          "titulo": "Modelos de OpenCode",
+          "url": "https://opencode.ai/docs/console/models",
+          "descripcion": "Consulta qué modelos están disponibles, cuánto cuestan y cómo tratan tus datos.",
+          "episodios": [
+            1
+          ]
+        },
+        {
+          "titulo": "Conecta tu propio modelo",
+          "url": "https://opencode.ai/docs/models",
+          "descripcion": "Configura el modelo que usas desde el editor o la terminal.",
+          "episodios": [
+            1,
+            8
+          ]
+        },
+        {
+          "titulo": "Higgsfield",
+          "url": "https://higgsfield.ai/blog/higgsfield-pricing-explained",
+          "descripcion": "Calcula cuántos clips puedes generar con los créditos de cada plan.",
+          "episodios": [
+            1
+          ]
+        },
+        {
+          "titulo": "Kling según Novoads",
+          "url": "https://novoads.ai/en/blog/is-kling-ai-free",
+          "descripcion": "Revisa las condiciones del plan gratuito, la marca de agua y el uso comercial.",
+          "episodios": [
+            1
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Dreamina",
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generator-usable-clips-guide-2026",
+          "descripcion": "Guía para generar clips con créditos gratuitos y revisar las opciones de exportación.",
+          "episodios": [
+            1
+          ]
+        },
+        {
+          "titulo": "fal.ai",
+          "url": "https://fal.ai/explore/text-to-video-apis?page=4",
+          "descripcion": "Compara modelos de texto a video por el costo de cada generación.",
+          "episodios": [
+            1
+          ]
+        },
+        {
+          "titulo": "LTX en tu PC",
+          "url": "https://ltx.io/blog/run-video-generation-model-locally",
+          "descripcion": "Revisa la tarjeta gráfica, el espacio y los pasos para generar video localmente.",
+          "episodios": [
+            1,
+            8
+          ]
+        },
+        {
+          "titulo": "OpenCode Go",
+          "url": "https://opencode.ai/docs/console/go/",
+          "descripcion": "Consulta los límites de la suscripción y compárala con el pago por uso.",
+          "episodios": [
+            1
+          ],
+          "lectura": true
+        }
+      ]
+    },
+    {
+      "id": "github-pages",
+      "nombre": "GitHub Pages",
+      "descripcion": "Publica una web estática desde tu repositorio y revisa qué archivos quedarán públicos.",
+      "recursos": [
+        {
+          "titulo": "Crea tu sitio en GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site",
+          "descripcion": "Prepara el repositorio y publica tu primera página.",
+          "episodios": [
+            2
+          ]
+        },
+        {
+          "titulo": "Vite en GitHub Pages",
+          "url": "https://vite.dev/guide/static-deploy",
+          "descripcion": "Configura la ruta base y automatiza la publicación con GitHub Actions.",
+          "episodios": [
+            2
+          ]
+        },
+        {
+          "titulo": "Si publicaste una clave",
+          "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+          "descripcion": "Revoca la clave expuesta y sigue la guía de GitHub para retirar datos del historial.",
+          "episodios": [
+            2
+          ]
+        },
+        {
+          "titulo": "Cómo funciona Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages",
+          "descripcion": "Distingue entre un sitio personal y el de un proyecto.",
+          "episodios": [
+            2
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Origen de publicación",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site",
+          "descripcion": "Elige la rama y la carpeta desde las que se publica tu página.",
+          "episodios": [
+            2
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Límites de GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+          "descripcion": "Consulta los usos permitidos y las cuotas antes de elegir dónde alojar tu web.",
+          "episodios": [
+            2,
+            7
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Protección de secretos",
+          "url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection",
+          "descripcion": "Conoce cómo GitHub detecta credenciales antes de que se publiquen.",
+          "episodios": [
+            2
+          ],
+          "lectura": true
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "nombre": "Skills para crear contenido",
+      "descripcion": "Guarda tu tono de voz y reutiliza el mismo flujo para guiones, carruseles y documentos.",
+      "recursos": [
+        {
+          "titulo": "Skills de Claude Code",
+          "url": "https://code.claude.com/docs/en/skills",
+          "descripcion": "Aprende dónde guardar SKILL.md y cómo invocar tus instrucciones.",
+          "episodios": [
+            3,
+            10
+          ]
+        },
+        {
+          "titulo": "Claude Code Templates",
+          "url": "https://github.com/davila7/claude-code-templates",
+          "descripcion": "Explora plantillas de creación de contenido para definir tu voz y tu público.",
+          "episodios": [
+            3,
+            10
+          ]
+        },
+        {
+          "titulo": "Claude YouTube",
+          "url": "https://github.com/agricidaniel/claude-youtube",
+          "descripcion": "Prepara ganchos, guiones de Shorts, títulos y descripciones para tu canal.",
+          "episodios": [
+            3,
+            10
+          ]
+        },
+        {
+          "titulo": "Marketing Skills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "descripcion": "Adapta una idea a publicaciones para distintas redes.",
+          "episodios": [
+            3,
+            10
+          ]
+        },
+        {
+          "titulo": "Claude IG",
+          "url": "https://github.com/nicojunk/claude-ig",
+          "descripcion": "Planifica el contenido de tu cuenta de Instagram.",
+          "episodios": [
+            3
+          ]
+        },
+        {
+          "titulo": "Instagram Carousel Skill",
+          "url": "https://github.com/jeevanbavandla/instagram-carousel-skill",
+          "descripcion": "Divide una publicación en diapositivas para un carrusel.",
+          "episodios": [
+            3,
+            10
+          ]
+        },
+        {
+          "titulo": "Skills de Anthropic",
+          "url": "https://github.com/anthropics/skills",
+          "descripcion": "Crea documentos, presentaciones, hojas de cálculo y PDF.",
+          "episodios": [
+            3
+          ]
+        },
+        {
+          "titulo": "Skills de Remotion",
+          "url": "https://github.com/remotion-dev/skills",
+          "descripcion": "Usa React para componer animaciones y videos desde tu proyecto.",
+          "episodios": [
+            3
+          ]
+        },
+        {
+          "titulo": "Cómo crear una skill",
+          "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf",
+          "descripcion": "Manual de Anthropic en PDF para diseñar y probar tus propias instrucciones.",
+          "episodios": [
+            3
+          ]
+        },
+        {
+          "titulo": "13 skills para redes",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1s2ds95/i_open_sourced_13_claude_code_skills_that_help/",
+          "descripcion": "Hilo de la comunidad sobre cómo mantener una voz propia al escribir.",
+          "episodios": [
+            3,
+            10
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Selección de CreatorFlow",
+          "url": "https://creatorflow.so/guides/best-claude-skills-for-creators",
+          "descripcion": "Compara skills para planificar, escribir y publicar contenido.",
+          "episodios": [
+            3,
+            10
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Flujo de creación de Pexo",
+          "url": "https://pexo.ai/blog/best-claude-code-skills-for-content-creation-5174",
+          "descripcion": "Identifica qué skill usar en cada etapa, desde la idea hasta la publicación.",
+          "episodios": [
+            3,
+            10
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Automatización con DKSpeaks",
+          "url": "https://dkspeaks.com/claude-code-skills-content-creators/",
+          "descripcion": "Ejemplos de tareas repetitivas que puedes delegar al preparar contenido.",
+          "episodios": [
+            3
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Guía de NeuralTrust",
+          "url": "https://neuraltrust.ai/blog/claude-code-skills",
+          "descripcion": "Repasa cómo se estructura una skill y cuándo se carga.",
+          "episodios": [
+            3
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Content Creator",
+          "url": "https://awesomeskill.ai/skill/claude-code-templates-content-creator",
+          "descripcion": "Ficha de la plantilla para redactar contenido con un estilo consistente.",
+          "episodios": [
+            3
+          ],
+          "lectura": true
+        }
+      ]
+    },
+    {
+      "id": "mods",
+      "nombre": "Mods de Claude Code",
+      "descripcion": "Personaliza la terminal. Revisa el código y los permisos de cada mod antes de instalarlo.",
+      "recursos": [
+        {
+          "titulo": "Documentación de mods",
+          "url": "https://code.claude.com/docs/en/plugins/mods/overview",
+          "descripcion": "Consulta los requisitos, permisos y opciones para activar o desactivar mods.",
+          "episodios": [
+            4,
+            10
+          ]
+        },
+        {
+          "titulo": "Claude Code Mods",
+          "url": "https://github.com/hamzafer/claude-code-mods",
+          "descripcion": "Colección de extensiones para grabar la terminal, revisar cambios y controlar el consumo.",
+          "episodios": [
+            4,
+            10
+          ]
+        },
+        {
+          "titulo": "ClaudeMod",
+          "url": "https://www.claudemod.com/",
+          "descripcion": "Busca mods de privacidad, vista previa de archivos y uso de tokens.",
+          "episodios": [
+            4,
+            10
+          ]
+        },
+        {
+          "titulo": "Nueve mods en acción",
+          "url": "https://www.youtube.com/watch?v=ucs0s1_3BIs",
+          "descripcion": "Video con ejemplos de instalación y uso en la terminal.",
+          "episodios": [
+            4
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Mods, hooks y skills",
+          "url": "https://medium.com/@kushalbanda/claude-code-mods-explained-what-they-can-do-that-hooks-and-skills-cant-538f91fe6f77",
+          "descripcion": "Artículo en Medium para distinguir qué puede hacer cada tipo de extensión.",
+          "episodios": [
+            4
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Guía de Clauding",
+          "url": "https://clauding.de/en/guides/claude-code-mods/",
+          "descripcion": "Aprende a instalar, crear y desactivar un mod.",
+          "episodios": [
+            4
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Tutorial de MindStudio",
+          "url": "https://www.mindstudio.ai/blog/claude-code-mods-how-to",
+          "descripcion": "Recorre la configuración y creación de mods paso a paso.",
+          "episodios": [
+            4
+          ],
+          "lectura": true
+        }
+      ]
+    },
+    {
+      "id": "shorts",
+      "nombre": "Clips verticales",
+      "descripcion": "Recorta un video largo, ajusta el encuadre y prepara los subtítulos para tus Shorts.",
+      "recursos": [
+        {
+          "titulo": "OpenShorts",
+          "url": "https://github.com/mutonby/openshorts",
+          "descripcion": "Código y guía para procesar videos en tu equipo y conectar el recorte a tu agente por MCP.",
+          "episodios": [
+            5,
+            10
+          ]
+        },
+        {
+          "titulo": "Docker",
+          "url": "https://docs.docker.com/get-started/",
+          "descripcion": "Prepara el entorno para ejecutar OpenShorts en contenedores.",
+          "episodios": [
+            5
+          ]
+        },
+        {
+          "titulo": "Google AI Studio",
+          "url": "https://aistudio.google.com/apikey",
+          "descripcion": "Gestiona tu clave de Gemini para seleccionar fragmentos del video. Requiere iniciar sesión.",
+          "episodios": [
+            5
+          ]
+        },
+        {
+          "titulo": "OpenShorts en Reddit",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1vtk53o/openshorts_mit_selfhosted_ai_clip_generator_just/",
+          "descripcion": "Conversación sobre cómo alojar el generador de clips en tu equipo.",
+          "episodios": [
+            5
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Guía de The Menon Lab",
+          "url": "https://themenonlab.blog/blog/openshorts-open-source-ai-clip-generator",
+          "descripcion": "Repasa el proceso de recorte automático y las piezas que lo componen.",
+          "episodios": [
+            5
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Generadores de clips locales",
+          "url": "https://www.reddit.com/r/selfhosted/comments/1w3vn9v/i_built_a_selfhosted_clip_generator_because_every/",
+          "descripcion": "Otro proyecto de la comunidad para comparar formas de extraer Shorts.",
+          "episodios": [
+            5
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "OpenShorts en piwheels",
+          "url": "https://www.piwheels.org/project/openshorts/",
+          "descripcion": "Ficha del paquete de Python del mismo nombre. Usa el repositorio de mutonby para seguir el video.",
+          "episodios": [
+            5
+          ],
+          "lectura": true
+        }
+      ]
+    },
+    {
+      "id": "datos-web",
+      "nombre": "Bases de datos",
+      "descripcion": "Compara almacenamiento, autenticación y límites antes de conectar tu web a un servicio.",
+      "recursos": [
+        {
+          "titulo": "Supabase",
+          "url": "https://supabase.com/pricing",
+          "descripcion": "Consulta las cuotas de Postgres, usuarios, archivos y funciones de cada plan.",
+          "episodios": [
+            6
+          ]
+        },
+        {
+          "titulo": "Firebase",
+          "url": "https://firebase.google.com/pricing",
+          "descripcion": "Revisa qué incluye Spark y qué se factura por uso en Blaze.",
+          "episodios": [
+            6
+          ]
+        },
+        {
+          "titulo": "Supabase gratis según Kavo",
+          "url": "https://mykavo.app/blog/supabase-free-tier-limits",
+          "descripcion": "Explora las cuotas y las pausas por inactividad.",
+          "episodios": [
+            6
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Supabase o Firebase según Kavo",
+          "url": "https://mykavo.app/blog/supabase-vs-firebase",
+          "descripcion": "Compara la estructura de datos y el tipo de aplicación que encaja con cada servicio.",
+          "episodios": [
+            6
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Comparativa de Jet Admin",
+          "url": "https://www.jetadmin.io/blog/supabase-vs-firebase/",
+          "descripcion": "Contrasta costos y límites al aumentar el uso de tu aplicación.",
+          "episodios": [
+            6
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Firebase según Activepieces",
+          "url": "https://www.activepieces.com/blog/firebase-pricing-2026-plans-costs-and-free-limits",
+          "descripcion": "Desglose de planes y costos por servicio.",
+          "episodios": [
+            6
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Cuándo ampliar Supabase",
+          "url": "https://nayankyada.com/blog/supabase-pricing-2026-free-tier-limits-compute-costs-when-to-upgrade",
+          "descripcion": "Ejemplos de consumo para decidir si necesitas cambiar de plan.",
+          "episodios": [
+            6
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Pausas en Supabase",
+          "url": "https://github.com/orgs/supabase/discussions/51126",
+          "descripcion": "Debate en GitHub sobre qué se considera actividad en un proyecto.",
+          "episodios": [
+            6
+          ],
+          "lectura": true
+        }
+      ]
+    },
+    {
+      "id": "hosting",
+      "nombre": "Alojamiento web",
+      "descripcion": "Revisa las condiciones de uso comercial y las cuotas de cada plataforma.",
+      "recursos": [
+        {
+          "titulo": "Vercel",
+          "url": "https://vercel.com/pricing",
+          "descripcion": "Compara los planes Hobby y Pro antes de publicar un proyecto para un cliente.",
+          "episodios": [
+            7
+          ]
+        },
+        {
+          "titulo": "Netlify",
+          "url": "https://www.netlify.com/pricing/",
+          "descripcion": "Revisa cómo se contabilizan los créditos, despliegues y transferencias.",
+          "episodios": [
+            7
+          ]
+        },
+        {
+          "titulo": "Cloudflare Pages",
+          "url": "https://pages.cloudflare.com/",
+          "descripcion": "Conecta un repositorio y publica un sitio estático en la red de Cloudflare.",
+          "episodios": [
+            7
+          ]
+        },
+        {
+          "titulo": "Comparativa de APIScout",
+          "url": "https://apiscout.dev/guides/vercel-vs-netlify-vs-cloudflare-pages-api-2026",
+          "descripcion": "Compara las API de despliegue de Vercel, Netlify y Cloudflare Pages.",
+          "episodios": [
+            7
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Cinco opciones para sitios estáticos",
+          "url": "https://guptadeepak.com/tools/top-5-static-site-hosting-jamstack-platforms-2026/",
+          "descripcion": "Compara plataformas de alojamiento para proyectos Jamstack.",
+          "episodios": [
+            7
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Hosting para un CMS",
+          "url": "https://unfoldcms.com/blog/cloudflare-pages-vs-netlify-vs-vercel-headless-cms-hosting",
+          "descripcion": "UnfoldCMS compara cómo publicar una web con contenido gestionado por separado.",
+          "episodios": [
+            7
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Cuotas según SaaSRadar",
+          "url": "https://www.saasradar.fr/en/blog/free-website-hosting-2026",
+          "descripcion": "Consulta los límites de nueve planes gratuitos de alojamiento.",
+          "episodios": [
+            7
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Alternativas a Netlify",
+          "url": "https://render.com/articles/best-netlify-alternatives-in-2026",
+          "descripcion": "Selección de Render para alojar sitios y aplicaciones.",
+          "episodios": [
+            7
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Dónde publicar un centro de ayuda",
+          "url": "https://www.theodorehq.com/docket/blog/posts/netlify-vercel-cloudflare-pages",
+          "descripcion": "Theodore HQ compara los tres servicios para un sitio de soporte.",
+          "episodios": [
+            7
+          ],
+          "lectura": true
+        }
+      ]
+    },
+    {
+      "id": "modelos",
+      "nombre": "IA en tu PC",
+      "descripcion": "Elige un modelo que quepa en tu memoria y deja espacio para la conversación.",
+      "recursos": [
+        {
+          "titulo": "Ollama",
+          "descripcion": "Descarga y ejecuta modelos locales desde la terminal.",
+          "episodios": [
+            8,
+            5
+          ],
+          "referencia": "ollama"
+        },
+        {
+          "titulo": "LM Studio",
+          "url": "https://lmstudio.ai/",
+          "descripcion": "Busca modelos y pruébalos en una interfaz gráfica.",
+          "episodios": [
+            8
+          ]
+        },
+        {
+          "titulo": "Hardware para Ollama",
+          "url": "https://www.autolearningagents.com/ollama/ollama-hardware.php",
+          "descripcion": "Revisa los requisitos de memoria y tarjeta gráfica.",
+          "episodios": [
+            8
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Guía de GPU y VRAM",
+          "url": "https://www.kunalganglani.com/blog/running-local-llms-2026-hardware-setup-guide",
+          "descripcion": "Ejemplos de equipos y configuraciones para ejecutar modelos locales.",
+          "episodios": [
+            8
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Modelos para Ollama",
+          "url": "https://www.morphllm.com/best-ollama-models",
+          "descripcion": "Selección de MorphLLM según memoria disponible y rendimiento en programación.",
+          "episodios": [
+            8
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Requisitos para IA local",
+          "url": "https://localaimaster.com/blog/ai-hardware-requirements-2025-complete-guide",
+          "descripcion": "Compara configuraciones de CPU, GPU y memoria.",
+          "episodios": [
+            8
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "RAM por tamaño de modelo",
+          "url": "https://thedeskbrief.com/ram-for-local-ai/",
+          "descripcion": "Estima la memoria necesaria según el número de parámetros.",
+          "episodios": [
+            8
+          ],
+          "lectura": true
+        }
+      ]
+    },
+    {
+      "id": "voz",
+      "nombre": "Voces y narración",
+      "descripcion": "Compara voces predefinidas y clonación. Revisa la licencia del modelo y usa voces con permiso.",
+      "recursos": [
+        {
+          "titulo": "ElevenLabs",
+          "url": "https://elevenlabs.io/pricing",
+          "descripcion": "Consulta créditos, opciones de clonación y permisos comerciales por plan.",
+          "episodios": [
+            9
+          ]
+        },
+        {
+          "titulo": "Kokoro",
+          "url": "https://github.com/hexgrad/kokoro",
+          "descripcion": "Genera narraciones con voces predefinidas usando un modelo ligero.",
+          "episodios": [
+            9
+          ]
+        },
+        {
+          "titulo": "F5-TTS",
+          "descripcion": "Genera voz a partir de texto y una muestra de audio de referencia.",
+          "episodios": [
+            9
+          ],
+          "referencia": "f5-tts"
+        },
+        {
+          "titulo": "Chatterbox",
+          "url": "https://github.com/resemble-ai/chatterbox",
+          "descripcion": "Repositorio de Resemble AI para sintetizar voz en tu equipo.",
+          "episodios": [
+            9
+          ]
+        },
+        {
+          "titulo": "ElevenLabs gratis según Stork",
+          "url": "https://www.stork.ai/blog/is-elevenlabs-free-2026",
+          "descripcion": "Qué puedes hacer con los créditos iniciales.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Kokoro, Chatterbox y XTTS",
+          "url": "https://localaimaster.com/blog/best-local-tts-models",
+          "descripcion": "Local AI Master compara voces, requisitos y clonación local.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Chatterbox AI en línea",
+          "url": "https://chatterboxai.net/",
+          "descripcion": "Servicio web de terceros para probar síntesis de voz.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "ElevenLabs según Cartesia",
+          "url": "https://www.cartesia.ai/learn/elevenlabs-pricing",
+          "descripcion": "Análisis de créditos y costos de la API.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Calculadora de BenchLM",
+          "url": "https://benchlm.ai/elevenlabs/pricing",
+          "descripcion": "Estima el costo de narrar tu guion con ElevenLabs.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Planes según BIGVU",
+          "url": "https://bigvu.tv/blog/elevenlabs-pricing-2026-plan-worth/",
+          "descripcion": "Compara los planes desde el punto de vista de un creador de video.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Costos por carácter",
+          "url": "https://katteb.com/blog/elevenlabs-ai-agent/",
+          "descripcion": "Katteb analiza cómo estimar el gasto al usar la API.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Licencias según Toolcolumn",
+          "url": "https://www.toolcolumn.com/learn/elevenlabs-free-vs-paid-plans",
+          "descripcion": "Diferencias entre los planes gratuitos y de pago para clonación y uso comercial.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Modelos de voz según Bland",
+          "url": "https://www.bland.ai/blog/best-open-source-text-to-speech-model",
+          "descripcion": "Explora alternativas de síntesis de voz de código abierto.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Kokoro a prueba",
+          "url": "https://kompozy.io/reviews/kokoro-tts",
+          "descripcion": "Reseña de Kompozy sobre el modelo de 82 millones de parámetros.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "F5-TTS en línea",
+          "url": "https://f5tts.org/",
+          "descripcion": "Demo de terceros. Evita subir grabaciones privadas.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Recomendaciones de LocalLLM",
+          "url": "https://www.reddit.com/r/LocalLLM/comments/1uh2xyh/what_is_the_best_opensource_tts_model_right_now/",
+          "descripcion": "Experiencias de la comunidad con distintos modelos de voz.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        },
+        {
+          "titulo": "Comparativa de Dograh",
+          "url": "https://www.dograh.com/hub/blogs/kokoro-vs-chatterbox-vs-xtts",
+          "descripcion": "Contrasta las características de Kokoro, Chatterbox y XTTS.",
+          "episodios": [
+            9
+          ],
+          "lectura": true
+        }
+      ]
+    }
+  ]
+}

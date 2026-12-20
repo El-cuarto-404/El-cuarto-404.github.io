@@ -15,15 +15,16 @@ import { filtrarSecciones } from './lib/datos'
 import { useEpisodioURL } from './lib/useEpisodioURL'
 
 function Pagina() {
-  const [ep, setEp] = useEpisodioURL()
-  const visibles = useMemo(() => filtrarSecciones(ep), [ep])
+  const [{ ep, temp }, setEp] = useEpisodioURL()
+  const visibles = useMemo(() => filtrarSecciones(ep, temp), [ep, temp])
   const total = visibles.reduce((n, s) => n + s.recursos.length, 0)
+  const lecturas = visibles.reduce((n, s) => n + s.recursos.filter((r) => r.lectura).length, 0)
   const desplazar = useDesplazar()
 
   // El filtro cambia la altura de la página: recalcula los disparadores.
   useEffect(() => {
     ScrollTrigger.refresh()
-  }, [ep])
+  }, [ep, temp])
 
   // Las fuentes y las imágenes cambian medidas al cargar.
   useEffect(() => {
@@ -43,16 +44,16 @@ function Pagina() {
       <a className="saltar chaflan" href="#recursos">
         Saltar a los recursos
       </a>
-      <Hero episodio={ep} onVerEpisodio={verEpisodio} />
+      <Hero temp={temp} episodio={ep} onVerEpisodio={verEpisodio} />
       <main>
         <div className="recursos" id="recursos" tabIndex={-1}>
-          <FiltroEpisodios ep={ep} onCambiar={setEp} total={total} />
+          <FiltroEpisodios temp={temp} ep={ep} onCambiar={setEp} total={total} lecturas={lecturas} />
           <NavCategorias secciones={visibles}>
             <RedesSociales redes={redes} nombre={sitio.nombre} className="lateral__redes" />
           </NavCategorias>
           <div className="listas">
             {visibles.length ? (
-              visibles.map((s) => <SeccionCategoria key={`${s.id}-${ep ?? 'todos'}`} seccion={s} />)
+              visibles.map((s) => <SeccionCategoria key={`${temp}-${s.id}-${ep ?? 'todos'}`} seccion={s} />)
             ) : (
               <p className="listas__vacio">Este episodio todavía no tiene enlaces.</p>
             )}

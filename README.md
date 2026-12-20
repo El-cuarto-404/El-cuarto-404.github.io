@@ -91,3 +91,9 @@ git push
 Para ver si la publicación terminó: `gh run list --limit 1` o la pestaña **Actions** del repositorio.
 
 Si algún día cambias a un dominio propio, actualiza `og:url` y `og:image` en `index.html`.
+
+## Temporadas
+
+La portada muestra T2. Los enlaces con solo `?ep=7` siguen abriendo T1. Para compartir un video nuevo usa `?temp=2&ep=7`. Para toda la primera temporada usa `?temp=1`.
+
+El asistente `npm run agregar` edita T1. Para T2 edita `src/data/temporada2.json` y ejecuta `npm run validar`. Los episodios van en orden ascendente. Cada recurso puede tener varios números en `episodios`. Usa `lectura: true` para las fuentes desplegables y `referencia` con el id de un recurso de T1 en lugar de repetir su URL.
